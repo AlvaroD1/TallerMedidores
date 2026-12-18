@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primario">#FF1E88E5</color>
+    <color name="primario_oscuro">#FF0D47A1</color>
+    <color name="acento">#FF00897B</color>
+
+    <color name="fondo">#FFF4F6FA</color>
+    <color name="borde">#FFD5DCE4</color>
+    <color name="campo_auto">#FFEAF4F3</color>
+    <color name="chip">#FFE3F0FD</color>
+    <color name="cabecera_tabla">#FFE8EDF4</color>
+
+    <color name="texto_principal">#FF1F2933</color>
+    <color name="texto_secundario">#FF5F6B7A</color>
+    <color name="header_subtexto">#CCFFFFFF</color>
+</resources>

@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- La app usa colores claros propios también en modo oscuro. -->
+    <style name="Base.Theme.TallerMedidor" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primario</item>
+        <item name="colorSecondary">@color/acento</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+</resources>

@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">TallerMedidor</string>
+
+    <!-- Pantalla de registro -->
+    <string name="titulo_registro">Registro de Medidor</string>
+    <string name="subtitulo_registro">Datos guardados en SQLite</string>
+    <string name="lbl_codigo">Cód. Medidor</string>
+    <string name="lbl_numero"># Medidor</string>
+    <string name="lbl_barrio">Barrio</string>
+    <string name="lbl_latitud">Latitud</string>
+    <string name="lbl_longitud">Longitud</string>
+    <string name="hint_gps">Automático</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_ver_detalle">Ver detalle de medidores</string>
+
+    <string name="gps_buscando">Obteniendo ubicación automáticamente…</string>
+    <string name="gps_ok">Ubicación obtenida automáticamente</string>
+    <string name="gps_desactivado">El GPS está desactivado. Actívalo para obtener la ubicación.</string>
+    <string name="gps_sin_permiso">Permiso de ubicación denegado. Habilítalo en Ajustes.</string>
+
+    <string name="error_obligatorio">Campo obligatorio</string>
+    <string name="error_sin_ubicacion">Aún no se obtiene la ubicación. Espera unos segundos.</string>
+    <string name="error_guardar">No se pudo guardar el medidor</string>
+    <string name="guardado_ok">Medidor guardado (registro N° %1$d)</string>
+
+    <!-- Pantalla de detalle -->
+    <string name="titulo_detalle">Detalle de Medidores</string>
+    <string name="volver">Volver</string>
+    <string name="col_numero">N°</string>
+    <string name="col_codigo">Código</string>
+    <string name="col_fecha">Fecha</string>
+    <string name="lista_vacia">No hay medidores registrados.\nRegistra uno desde la pantalla anterior.</string>
+    <string name="item_numero"># Medidor: %1$s</string>
+    <string name="item_barrio">Barrio: %1$s</string>
+    <string name="item_coordenadas">Lat: %1$s   ·   Lon: %2$s</string>
+    <plurals name="total_registros">
+        <item quantity="one">%d registro</item>
+        <item quantity="other">%d registros</item>
+    </plurals>
+</resources>
